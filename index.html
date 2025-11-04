@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="AnphaWeb - Criação de Sites e Sistemas">
+    <meta name="keywords" content="AnphaWeb, criação de sites, desenvolvimento web, sistemas, aplicações web">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>AnphaWeb | Criação de Sites e Sistemas</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800,900&display=swap"
+        rel="stylesheet">
+
+    <!-- Css Styles -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
+    <link rel="stylesheet" href="css/font-awesome.min.css" type="text/css">
+    <link rel="stylesheet" href="css/elegant-icons.css" type="text/css">
+    <link rel="stylesheet" href="css/flaticon.css" type="text/css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css" type="text/css">
+    <link rel="stylesheet" href="css/slicknav.min.css" type="text/css">
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+</head>
+
+<body>
+    <!-- Page Preloder -->
+    <div id="preloder">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Offcanvas Menu Begin -->
+    <div class="offcanvas__menu__overlay"></div>
+    <div class="offcanvas__menu__wrapper">
+        <div class="canvas__close">
+            <span class="fa fa-times-circle-o"></span>
+        </div>
+        <div class="offcanvas__logo">
+            <a href="#"><img src="img/logo.png" alt="AnphaWeb"></a>
+        </div>
+        <nav class="offcanvas__menu mobile-menu">
+            <ul>
+                <li class="active"><a href="./index.html">Início</a></li>
+                <li><a href="./sobre.html">Sobre</a></li>
+                <li><a href="./servicos.html">Serviços</a></li>
+                <li><a href="#">Páginas</a>
+                    <ul class="dropdown">
+                        <li><a href="./precos.html">Preços</a></li>
+                        <li><a href="./portfolio.html">Portfólio</a></li>
+                        <li><a href="./404.html">404</a></li>
+                    </ul>
+                </li>
+                <li><a href="./blog.html">Blog</a></li>
+                <li><a href="./contato.html">Contato</a></li>
+            </ul>
+        </nav>
+        <div id="mobile-menu-wrap"></div>
+        <div class="offcanvas__auth">
+            <ul>
+                <li><a href="#"><span class="icon_chat_alt"></span> Atendimento Online</a></li>
+                <li><a href="#"><span class="fa fa-user"></span> Área do Cliente</a></li>
+            </ul>
+        </div>
+        <div class="offcanvas__info">
+            <ul>
+                <li><span class="icon_phone"></span> (11) 9999-9999</li>
+                <li><span class="fa fa-envelope"></span> contato@anphaweb.com.br</li>
+            </ul>
+        </div>
+    </div>
+    <!-- Offcanvas Menu End -->
+
+    <!-- Header Section Begin -->
+    <header class="header-section">
+        <div class="header__info">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 col-md-6">
+                        <div class="header__info-left">
+                            <ul>
+                                <li><span class="icon_phone"></span> (11) 9999-9999</li>
+                                <li><span class="fa fa-envelope"></span> contato@anphaweb.com.br</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6">
+                        <div class="header__info-right">
+                            <ul>
+                                <li><a href="#"><span class="icon_chat_alt"></span> Atendimento Online</a></li>
+                                <li><a href="#"><span class="fa fa-user"></span> Área do Cliente</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-3">
+                    <div class="header__logo">
+                        <a href="./index.html"><img src="img/logo.png" alt="AnphaWeb"></a>
+                    </div>
+                </div>
+                <div class="col-lg-9 col-md-9">
+                    <nav class="header__menu">
+                        <ul>
+                            <li class="active"><a href="./index.html">Início</a></li>
+                            <li><a href="./sobre.html">Sobre</a></li>
+                            <li><a href="./servicos.html">Serviços</a></li>
+                            <li><a href="#">Páginas</a>
+                                <ul class="dropdown">
+                                    <li><a href="./precos.html">Preços</a></li>
+                                    <li><a href="./portfolio.html">Portfólio</a></li>
+                                    <li><a href="./404.html">404</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="./blog.html">Blog</a></li>
+                            <li><a href="./contato.html">Contato</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="canvas__open">
+                <span class="fa fa-bars"></span>
+            </div>
+        </div>
+    </header>
+    <!-- Header End -->
+
+    <!-- Hero Section Begin -->
+    <section class="hero-section">
+        <div class="hero__slider owl-carousel">
+            <div class="hero__item set-bg" data-setbg="img/hero/hero-1.jpg">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="hero__text">
+                                <h5>Sites a partir de R$ 1.299</h5>
+                                <h2>Soluções digitais para<br />impulsionar seu negócio</h2>
+                                <a href="#" class="primary-btn">Solicitar Orçamento</a>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="hero__img">
+                                <img src="img/hero/web-development.png" alt="Desenvolvimento Web">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__item set-bg" data-setbg="img/hero/hero-1.jpg">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="hero__text">
+                                <h5>Sistemas sob medida</h5>
+                                <h2>Desenvolvemos a solução<br />ideal para sua empresa</h2>
+                                <a href="#" class="primary-btn">Conhecer Serviços</a>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="hero__img">
+                                <img src="img/hero/custom-software.png" alt="Sistemas Personalizados">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Hero Section End -->
+
+    <!-- Register Domain Section Begin -->
+    <section class="register-domain spad">
+        <div class="container">
+            <div class="row d-flex justify-content-center">
+                <div class="col-lg-8">
+                    <div class="register__text">
+                        <div class="section-title">
+                            <h3>Disponibilidade do seu domínio!</h3>
+                        </div>
+                        <div class="register__form">
+                            <form action="#">
+                                <input type="text" placeholder="ex: suaempresa">
+                                <div class="change__extension">
+                                    .com.br
+                                    <ul>
+                                        <li>.com</li>
+                                        <li>.net</li>
+                                        <li>.art</li>
+                                    </ul>
+                                </div>
+                                <button type="submit" class="site-btn">Verificar</button>
+                            </form>
+                        </div>
+                        <div class="register__result">
+                            <ul>
+                                <li>.com <span>R$ 49,90/ano</span></li>
+                                <li>.com.br <span>R$ 39,90/ano</span></li>
+                                <li>.net <span>R$ 59,90/ano</span></li>
+                                <li>.art <span>R$ 69,90/ano</span></li>
+                                <li>.dev <span>R$ 79,90/ano</span></li>
+                            </ul>
+                        </div>
+                        <p>Além de criar seu site ou sistema, também cuidamos do registro do seu domínio, hospedagem de alta performance e e-mails profissionais para sua empresa.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Register Domain Section End -->
+
+    <!-- Services Section Begin -->
+    <section class="services-section spad">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="section-title">
+                        <h3>Nossos Serviços de Desenvolvimento</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-4 col-sm-6">
+                    <div class="services__item">
+                        <h5>Sites Institucionais</h5>
+                        <span>A partir de R$ 1.299</span>
+                        <p>Desenvolvemos sites modernos e responsivos que representam sua marca e convertem visitantes em clientes.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-6">
+                    <div class="services__item">
+                        <h5>E-commerce</h5>
+                        <span>A partir de R$ 3.999</span>
+                        <p>Lojas virtuais completas com catálogo de produtos, carrinho de compras e integração com meios de pagamento.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-6">
+                    <div class="services__item">
+                        <h5>Sistemas Web</h5>
+                        <span>Sob consulta</span>
+                        <p>Sistemas personalizados para automatizar processos, gestão empresarial e soluções específicas para seu negócio.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-6">
+                    <div class="services__item">
+                        <h5>SEO e Marketing</h5>
+                        <span>Planos personalizados</span>
+                        <p>Otimização para mecanismos de busca e estratégias de marketing digital para aumentar sua visibilidade online.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-6">
+                    <div class="services__item">
+                        <h5>Hospedagem</h5>
+                        <span>A partir de R$ 29,90/mês</span>
+                        <p>Hospedagem de alta performance com suporte técnico especializado e certificado SSL incluso.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-6">
+                    <div class="services__item">
+                        <h5>Manutenção</h5>
+                        <span>Planos mensais</span>
+                        <p>Manutenção contínua, atualizações de segurança e suporte técnico para seu site ou sistema.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Services Section End -->
+
+    <!-- Pricing Section Begin -->
+    <section class="pricing-section spad">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-7 col-md-7">
+                    <div class="section-title normal-title">
+                        <h3>Nossos Planos de Criação de Sites</h3>
+                    </div>
+                </div>
+                <div class="col-lg-5 col-md-5">
+                    <div class="pricing__swipe-btn">
+                        <label for="mensal" class="active">À Vista
+                            <input type="radio" id="mensal">
+                        </label>
+                        <label for="anual">Parcelado
+                            <input type="radio" id="anual">
+                        </label>
+                    </div>
+                </div>
+            </div>
+            <div class="row mensal__plans active">
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="pricing__item">
+                        <h4>Institucional Básico</h4>
+                        <h3>R$ 1.299 <span>/ à vista</span></h3>
+                        <ul>
+                            <li>Até 5 páginas</li>
+                            <li>Design responsivo</li>
+                            <li>Formulário de contato</li>
+                            <li>Otimização básica SEO</li>
+                            <li>Integração com redes sociais</li>
+                            <li>Suporte por 30 dias</li>
+                            <li>Treinamento de uso</li>
+                        </ul>
+                        <a href="#" class="primary-btn">Solicitar Orçamento</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="pricing__item">
+                        <h4>Institucional Plus</h4>
+                        <h3>R$ 2.499 <span>/ à vista</span></h3>
+                        <ul>
+                            <li>Até 10 páginas</li>
+                            <li>Design personalizado</li>
+                            <li>Blog integrado</li>
+                            <li>Galeria de imagens</li>
+                            <li>Otimização avançada SEO</li>
+                            <li>Suporte por 60 dias</li>
+                            <li>Painel administrativo</li>
+                        </ul>
+                        <a href="#" class="primary-btn">Solicitar Orçamento</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="pricing__item">
+                        <h4>E-commerce</h4>
+                        <h3>R$ 3.999 <span>/ à vista</span></h3>
+                        <ul>
+                            <li>Catálogo de produtos</li>
+                            <li>Carrinho de compras</li>
+                            <li>Integração com pagamento</li>
+                            <li>Painel administrativo</li>
+                            <li>Relatórios de vendas</li>
+                            <li>Suporte por 90 dias</li>
+                            <li>Treinamento completo</li>
+                        </ul>
+                        <a href="#" class="primary-btn">Solicitar Orçamento</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="pricing__item">
+                        <h4>Sistema Personalizado</h4>
+                        <h3>Sob consulta <span>/ projeto</span></h3>
+                        <ul>
+                            <li>Análise de requisitos</li>
+                            <li>Desenvolvimento sob medida</li>
+                            <li>Testes e validação</li>
+                            <li>Documentação técnica</li>
+                            <li>Treinamento da equipe</li>
+                            <li>Suporte especializado</li>
+                            <li>Manutenção contínua</li>
+                        </ul>
+                        <a href="#" class="primary-btn">Falar com Especialista</a>
+                    </div>
+                </div>
+            </div>
+            <div class="row anual__plans">
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="pricing__item">
+                        <h4>Institucional Básico</h4>
+                        <h3>12x R$ 129 <span>/ no cartão</span></h3>
+                        <ul>
+                            <li>Até 5 páginas</li>
+                            <li>Design responsivo</li>
+                            <li>Formulário de contato</li>
+                            <li>Otimização básica SEO</li>
+                            <li>Integração com redes sociais</li>
+                            <li>Suporte por 30 dias</li>
+                            <li>Treinamento de uso</li>
+                        </ul>
+                        <a href="#" class="primary-btn">Solicitar Orçamento</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="pricing__item">
+                        <h4>Institucional Plus</h4>
+                        <h3>12x R$ 249 <span>/ no cartão</span></h3>
+                        <ul>
+                            <li>Até 10 páginas</li>
+                            <li>Design personalizado</li>
+                            <li>Blog integrado</li>
+                            <li>Galeria de imagens</li>
+                            <li>Otimização avançada SEO</li>
+                            <li>Suporte por 60 dias</li>
+                            <li>Painel administrativo</li>
+                        </ul>
+                        <a href="#" class="primary-btn">Solicitar Orçamento</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="pricing__item">
+                        <h4>E-commerce</h4>
+                        <h3>12x R$ 399 <span>/ no cartão</span></h3>
+                        <ul>
+                            <li>Catálogo de produtos</li>
+                            <li>Carrinho de compras</li>
+                            <li>Integração com pagamento</li>
+                            <li>Painel administrativo</li>
+                            <li>Relatórios de vendas</li>
+                            <li>Suporte por 90 dias</li>
+                            <li>Treinamento completo</li>
+                        </ul>
+                        <a href="#" class="primary-btn">Solicitar Orçamento</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="pricing__item">
+                        <h4>Sistema Personalizado</h4>
+                        <h3>Parcele seu projeto</h3>
+                        <ul>
+                            <li>Análise de requisitos</li>
+                            <li>Desenvolvimento sob medida</li>
+                            <li>Testes e validação</li>
+                            <li>Documentação técnica</li>
+                            <li>Treinamento da equipe</li>
+                            <li>Suporte especializado</li>
+                            <li>Manutenção contínua</li>
+                        </ul>
+                        <a href="#" class="primary-btn">Falar com Especialista</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Pricing Section End -->
+
+    <!-- Achievement Section Begin -->
+    <section class="achievement-section set-bg spad" data-setbg="img/achievement-bg.jpg">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-3 col-sm-6">
+                    <div class="achievement__item">
+                        <span class="fa fa-user-o"></span>
+                        <h2 class="achieve-counter">368</h2>
+                        <p>Clientes Satisfeitos</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-6">
+                    <div class="achievement__item">
+                        <span class="fa fa-edit"></span>
+                        <h2 class="achieve-counter">542</h2>
+                        <p>Projetos Entregues</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-6">
+                    <div class="achievement__item">
+                        <span class="fa fa-shopping-cart"></span>
+                        <h2 class="achieve-counter">127</h2>
+                        <p>Lojas Virtuais</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-6">
+                    <div class="achievement__item">
+                        <span class="fa fa-cog"></span>
+                        <h2 class="achieve-counter">89</h2>
+                        <p>Sistemas Desenvolvidos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Achievement Section End -->
+
+    <!-- Work Section Begin -->
+    <section class="work-section spad">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="section-title">
+                        <h3>COMO DESENVOLVEMOS SEU PROJETO?</h3>
+                    </div>
+                    <div class="work__text">
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <div class="work__item">
+                                    <i class="fa fa-desktop"></i>
+                                    <span>CRIAÇÃO DE SITES E SISTEMAS</span>
+                                    <h3>DESENVOLVIMENTO PERSONALIZADO</h3>
+                                    <p>Desenvolvemos cada projeto com metodologia ágil, garantindo transparência, qualidade e entrega dentro do prazo. Utilizamos as melhores tecnologias do mercado para criar soluções eficientes e escaláveis.</p>
+                                    <a href="#" class="primary-btn">Ver Portfólio</a>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="work__item">
+                                    <i class="fa fa-shopping-bag"></i>
+                                    <span>E-COMMERCE E LOJAS VIRTUAIS</span>
+                                    <h3>VENDAS ONLINE</h3>
+                                    <p>Criamos lojas virtuais completas com catálogo de produtos, carrinho de compras, integração com meios de pagamento e gestão de estoque. Tudo otimizado para conversão e experiência do usuário.</p>
+                                    <a href="#" class="primary-btn">Saber Mais</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Work Section End -->
+
+    <!-- Choose Plan Section Begin -->
+    <section class="choose-plan-section spad">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-md-6">
+                    <img src="img/choose-plan.png" alt="Processo de Desenvolvimento">
+                </div>
+                <div class="col-lg-6 col-md-6">
+                    <div class="plan__text">
+                        <h3>Domínio grátis + hospedagem premium com cada projeto!</h3>
+                        <ul>
+                            <li><span class="fa fa-check"></span> Domínio Grátis por 1 ano</li>
+                            <li><span class="fa fa-check"></span> E-mails Profissionais</li>
+                            <li><span class="fa fa-check"></span> Hospedagem de Alta Performance</li>
+                            <li><span class="fa fa-check"></span> Certificado SSL Incluso</li>
+                            <li><span class="fa fa-check"></span> Backup Automático</li>
+                            <li><span class="fa fa-check"></span> Suporte Técnico Especializado</li>
+                        </ul>
+                        <a href="#" class="primary-btn">Solicitar Orçamento</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Choose Plan Section End -->
+
+    <!-- Footer Section Begin -->
+    <footer class="footer-section">
+        <div class="footer__top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 col-md-6">
+                        <div class="footer__top-call">
+                            <h5>Precisa de ajuda? Fale conosco</h5>
+                            <h2>(11) 9999-9999</h2>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6">
+                        <div class="footer__top-auth">
+                            <h5>Vamos transformar sua ideia em realidade digital</h5>
+                            <a href="#" class="primary-btn">Área do Cliente</a>
+                            <a href="#" class="primary-btn sign-up">Solicitar Orçamento</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer__text set-bg" data-setbg="img/footer-bg.png">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 col-sm-12">
+                        <div class="footer__text-about">
+                            <div class="footer__logo">
+                                <a href="./index.html"><img src="img/logo.png" alt="AnphaWeb"></a>
+                            </div>
+                            <p>A AnphaWeb é especializada em criação de sites, sistemas web e soluções digitais personalizadas. Desenvolvemos projetos que impulsionam negócios e transformam ideias em realidade digital.</p>
+                            <div class="footer__social">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-instagram"></i></a>
+                                <a href="#"><i class="fa fa-linkedin"></i></a>
+                                <a href="#"><i class="fa fa-youtube-play"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6 col-sm-6">
+                        <div class="footer__text-widget">
+                            <h5>Empresa</h5>
+                            <ul>
+                                <li><a href="#">Sobre Nós</a></li>
+                                <li><a href="#">Nossa Equipe</a></li>
+                                <li><a href="#">Portfólio</a></li>
+                                <li><a href="#">Blog</a></li>
+                                <li><a href="#">Trabalhe Conosco</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6 col-sm-6">
+                        <div class="footer__text-widget">
+                            <h5>Serviços</h5>
+                            <ul>
+                                <li><a href="#">Sites Institucionais</a></li>
+                                <li><a href="#">E-commerce</a></li>
+                                <li><a href="#">Sistemas Web</a></li>
+                                <li><a href="#">SEO e Marketing</a></li>
+                                <li><a href="#">Hospedagem</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12">
+                        <div class="footer__text-widget">
+                            <h5>CONTATO</h5>
+                            <ul class="footer__widget-info">
+                                <li><span class="fa fa-map-marker"></span> Av. Paulista, 1000 - Bela Vista<br />
+                                    São Paulo - SP, 01310-100</li>
+                                <li><span class="fa fa-mobile"></span> (11) 9999-9999 | (11) 8888-8888</li>
+                                <li><span class="fa fa-headphones"></span> contato@anphaweb.com.br</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer__text-copyright">
+                    <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+  Copyright &copy;<script>document.write(new Date().getFullYear());</script> Todos os direitos reservados | AnphaWeb - Criação de Sites e Sistemas
+  <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer Section End -->
+
+    <!-- Js Plugins -->
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.slicknav.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
